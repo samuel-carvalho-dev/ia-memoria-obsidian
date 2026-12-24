@@ -1,0 +1,14 @@
+# bancos gerados pelo ChromaDB
+banco/
+banco-exemplo/
+
+# dados pessoais
+caminho_cofre.txt
+memoria.md
+todas_as_notas.md
+
+# arquivos do Python, do Obsidian e do VS Code
+__pycache__/
+.venv/
+.obsidian/
+.vscode/
