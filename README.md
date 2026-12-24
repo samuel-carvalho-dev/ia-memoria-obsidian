@@ -2,7 +2,7 @@
 
 Um assistente que responde perguntas usando as minhas notas do [Obsidian](https://obsidian.md) e diz de qual nota tirou a resposta. A IA roda no próprio computador, então as notas não são enviadas para nenhum serviço na nuvem.
 
-<!-- GIF: troque esta linha por ![Assistente respondendo com a fonte](demo.gif) -->
+ ![Assistente respondendo com a fonte](demo.gif) 
 
 ## O que ele faz
 
