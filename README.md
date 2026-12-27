@@ -1,3 +1,5 @@
+![IA com memória: responde com as suas notas e mostra de onde tirou](imagens/capa.jpg)
+
 # Assistente de IA com notas do Obsidian
 
 Um assistente que responde perguntas usando as minhas notas do [Obsidian](https://obsidian.md) e diz de qual nota tirou a resposta. A IA roda no próprio computador, então as notas não são enviadas para nenhum serviço na nuvem.
@@ -44,7 +46,7 @@ Essa técnica se chama **RAG** (*Retrieval-Augmented Generation*): o programa bu
 Você precisa do [Python](https://www.python.org/downloads/) e do [Ollama](https://ollama.com/download). Usei Windows, Python 3.14 e uma placa de vídeo com 12 GB. O modelo de IA ocupa cerca de 8 GB. Em um computador mais simples, troque a variável `IA` no `config.py` por um modelo menor.
 
 ```
-git clone https://github.com/samuelcarvalho67/ia-memoria-obsidian.git
+git clone https://github.com/samuel-carvalho-dev/ia-memoria-obsidian.git
 cd ia-memoria-obsidian
 py -m pip install -r requirements.txt
 ollama pull gemma4:12b
@@ -94,4 +96,4 @@ Para a nota abrir sozinha, a pasta precisa estar aberta como cofre no Obsidian.
 
 ## Sobre o projeto
 
-Feito por [Samuel Carvalho](https://github.com/samuelcarvalho67), estudante de Ciência da Computação, para aprender Python, bancos vetoriais e IA local. Usei o Claude como tutor e para escrever parte do código.
+Feito por [Samuel Carvalho](https://github.com/samuel-carvalho-dev), estudante de Ciência da Computação, para aprender Python, bancos vetoriais e IA local. Usei o Claude como tutor e para escrever parte do código.
