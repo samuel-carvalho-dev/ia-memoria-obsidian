@@ -1,4 +1,4 @@
-![IA com memória: responde com as suas notas e mostra de onde tirou](imagens/capa.jpg)
+![ia-memoria-obsidian: responde com as suas notas e mostra de onde tirou](imagens/capa.svg)
 
 # Assistente de IA com notas do Obsidian
 
